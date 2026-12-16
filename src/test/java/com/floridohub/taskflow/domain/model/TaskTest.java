@@ -26,11 +26,13 @@ class TaskTest {
         );
     }
 
+
+
     @Test
     void deveCriarTarefaComDadosCorretos() {
         assertNotNull(task.getId());
-        assertEquals("Estudar Java", task.getTitle());
-        assertEquals("Estudar testes unitários", task.getDescription());
+        assertEquals("Estudar Geografia", task.getTitle());
+        assertEquals("Estudar guerra-fria", task.getDescription());
         assertEquals(TaskPriority.HIGH, task.getPriority());
         assertEquals(TaskStatus.PENDING, task.getStatus());
     }

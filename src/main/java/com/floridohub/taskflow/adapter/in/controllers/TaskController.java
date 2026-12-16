@@ -69,7 +69,7 @@ public class TaskController implements GenericResource {
                 request.dueDate()
         );
 
-        return ResponseEntity.ok(updatedTask);
+        return ResponseEntity.noContent().build();
     }
 
     @PatchMapping("/{id}/start")
